@@ -1,0 +1,36 @@
+﻿# 1. SECRETS & ENV
+.env
+.env.*
+application-local.yml
+application-prod.yml
+*.pem
+*.key
+
+# 2. JAVA / SPRING BOOT
+target/
+!.mvn/wrapper/maven-wrapper.jar
+build/
+.gradle/
+*.jar
+*.war
+*.class
+*.log
+
+# 3. NODE / REACT / VITE
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+
+# 4. AI / MODEL ARTIFACTS
+*.gguf
+*.safetensors
+*.bin
+.ollama/
+
+# 5. IDEs & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
