@@ -1,18 +1,7 @@
 ﻿# 1. SECRETS & ENV
 .env
 .env.*
-application-local.yml
-application-prod.yml
-*.pem
-*.key
 
-# 2. JAVA / SPRING BOOT
-target/
-!.mvn/wrapper/maven-wrapper.jar
-build/
-.gradle/
-*.jar
-*.war
 *.class
 # 3. NODE / REACT / VITE
 **/node_modules/
@@ -34,20 +23,9 @@ dist-ssr
 *.local
 
 # Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
-.DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+.idea*.suo
 
 
 # 5. IDEs & OS
 .idea/
 *.iml
-.vscode/
-.DS_Store
-Thumbs.db

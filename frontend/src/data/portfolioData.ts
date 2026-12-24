@@ -1,10 +1,10 @@
 import type {Project} from '../types/portfolio';
 
 export const PROFILE = {
-    name: 'Ton Nom',
-    role: 'Software & AI Systems Engineer',
-    tagline: 'Conception d’architectures distribuées résilientes (Java, Spring, Kafka) et de systèmes agentiques en production (RAG, MCP).',
-    availability: 'Disponible pour des opportunités Architecture & AI Engineering',
+    name: 'TAHRI Othmane',
+    role: 'Software & AI Engineer',
+    tagline: 'Conception d’architectures distribuées résilientes et de systèmes agentiques(RAG, MCP).',
+    availability: 'Disponible pour des opportunités Software & AI Engineering',
     githubUrl: 'https://github.com',
     linkedinUrl: 'https://linkedin.com',
 };
